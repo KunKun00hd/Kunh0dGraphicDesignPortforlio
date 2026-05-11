@@ -1,0 +1,95 @@
+/* ===== My Portfolio Design ===== */
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a;
+  color: #333;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #2a2a2a;
+  padding: 15px 20px;
+  text-align: center;
+  border-bottom: 3px solid #ff6b6b;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 12px;
+  margin: 0 5px;
+  display: inline-block;
+  font-size: 14px;
+}
+
+nav a:hover {
+  background-color: #ff6b6b;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background-image:url(image)
+  
+}
+
+/* the heading */
+h1 {
+  color: #2a2a2a;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+h2 {
+  color: #ff6b6b;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+/* letters */
+p {
+  color: #555;
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 5px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Footer */
+footer {
+  background-color: #2a2a2a;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
